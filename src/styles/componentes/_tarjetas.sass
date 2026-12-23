@@ -24,11 +24,24 @@
   &--azul
     background-color: $color-sistema-e
 
-  &--boton
+  &--adicional-1
+    background-color: $color-adicional-1
+
+  &--fondo-img-01
+    color: $color-sistema-texto !important
+    background-image: url(../assets/curso/tema1/img_27.png) !important
     border-radius: 20px
-    background-color: $color-sistema-h
-    cursor: pointer
-    transition: background-color 0.3s ease-in-out
+    position: relative
+    display: flex
+    flex-direction: column
+    overflow: hidden
+    background-repeat: no-repeat
+    background-size: cover
+    background-position: center
+    *
+      color: textColor($color-sistema-h)
+    @media screen and (max-width: 1024px)
+      background-image: url(../assets/curso/tema2/img_6.png) !important
 
     &.color-primario
       &:active, &:focus, &:hover
@@ -51,6 +64,92 @@
         *
           color: textColor($color-acento-botones)
 
+  //Tarjeta bg-img
+  &--bg-img
+    overflow: hidden
+    figure
+      margin: 0
+      height: 100%
+      img
+        width: 100%
+        height: 100%
+        object-fit: cover
+        object-position: center
+        display: block
+
+    &.color-primario
+      background-color: $color-primario
+      *
+        color: textColor($color-primario)
+      &--borde
+        background-color: color.adjust($color-primario, $lightness: 50%)
+        color: textColor(color.adjust($color-primario, $lightness: 50%))
+        border: solid 4px $color-primario
+    &.color-primario-vo
+      background-color: $color-primario-vo
+      *
+        color: textColor($color-primario-vo)
+      &--borde
+        background-color: color.adjust($color-primario-vo, $lightness: 50%)
+        color: textColor(color.adjust($color-primario-vo, $lightness: 50%))
+        border: solid 4px $color-primario-vo
+    &.color-secundario
+      background-color: $color-secundario
+      *
+        color: textColor($color-secundario)
+      &--borde
+        background-color: color.adjust($color-secundario, $lightness: 50%)
+        color: textColor(color.adjust($color-secundario, $lightness: 50%))
+        border: solid 4px $color-secundario
+    &.color-secundario-v
+      background-color: $color-secundario-v
+      *
+        color: textColor($color-secundario-v)
+      &--borde
+        background-color: color.adjust($color-secundario-v, $lightness: 50%)
+        color: textColor(color.adjust($color-secundario-v, $lightness: 50%))
+        border: solid 4px $color-secundario-v
+    &.color-secundario-vo
+      background-color: $color-secundario-vo
+      *
+        color: textColor($color-secundario-vo)
+      &--borde
+        background-color: color.adjust($color-secundario-vo, $lightness: 50%)
+        color: textColor(color.adjust($color-secundario-vo, $lightness: 50%))
+        border: solid 4px $color-secundario-vo
+    &.color-terciario
+      background-color: $color-terciario
+      *
+        color: textColor($color-terciario)
+      &--borde
+        background-color: color.adjust($color-terciario, $lightness: 50%)
+        color: textColor(color.adjust($color-terciario, $lightness: 50%))
+        border: solid 4px $color-terciario
+    &.color-acento-contenido
+      background-color: $color-acento-contenido
+      *
+        color: textColor($color-acento-contenido)
+      &--borde
+        background-color: color.adjust($color-acento-contenido, $lightness: 50%)
+        color: textColor(color.adjust($color-acento-contenido, $lightness: 50%))
+        border: solid 4px $color-acento-contenido
+    &.color-acento-contenido-vc
+      background-color: $color-acento-contenido-vc
+      *
+        color: textColor($color-acento-contenido-vc)
+      &--borde
+        background-color: color.adjust($color-acento-contenido-vc, $lightness: 50%)
+        color: textColor(color.adjust($color-acento-contenido-vc, $lightness: 50%))
+        border: solid 4px $color-acento-contenido-vc
+    &.color-acento-botones
+      background-color: $color-acento-botones
+      *
+        color: textColor($color-acento-botones)
+      &--borde
+        background-color: color.adjust($color-acento-botones, $lightness: 50%)
+        color: textColor(color.adjust($color-acento-botones, $lightness: 50%))
+        border: solid 4px $color-acento-botones
+
   &--tabla
     background-color: $color-sistema-e
     &:nth-child(even)
@@ -64,14 +163,70 @@
       background-color: color.adjust($color-primario, $lightness: 50%)
       color: textColor(color.adjust($color-primario, $lightness: 50%))
       border: solid 4px $color-primario
+  &.color-primario-vc
+    background-color: $color-primario-vc
+    *
+      color: textColor($color-primario-vc)
+    &--borde
+      background-color: color.adjust($color-primario-vc, $lightness: 50%)
+      color: textColor(color.adjust($color-primario-vc, $lightness: 50%))
+      border: solid 4px $color-primario-vc
+  &.color-primario-v
+    background-color: $color-primario-v
+    *
+      color: textColor($color-primario-v)
+    &--borde
+      background-color: color.adjust($color-primario-v, $lightness: 50%)
+      color: textColor(color.adjust($color-primario-v, $lightness: 50%))
+      border: solid 4px $color-primario-v
+  &.color-primario-vo
+    background-color: $color-primario-vo
+    *
+      color: textColor($color-primario-vo)
+    &--borde
+      background-color: color.adjust($color-primario-vo, $lightness: 50%)
+      color: textColor(color.adjust($color-primario-vo, $lightness: 50%))
+      border: solid 4px $color-primario-vo
   &.color-secundario
     background-color: $color-secundario
     *
       color: textColor($color-secundario)
     &--borde
-      background-color: color.adjust($color-secundario, $lightness: 50%)
+      background-color: $color-secundario-vc
       color: textColor(color.adjust($color-secundario, $lightness: 50%))
       border: solid 4px $color-secundario
+  &.color-secundario-vc
+    background-color: $color-secundario-vc
+    *
+      color: textColor($color-secundario-vc)
+    &--borde
+      background-color: $color-secundario-vc
+      color: textColor(color.adjust($color-secundario-vc, $lightness: 50%))
+      border: solid 4px $color-secundario-vc
+  &.color-secundario-vo
+    background-color: $color-secundario-vo
+    *
+      color: textColor($color-secundario-vo)
+    &--borde
+      background-color: color.adjust($color-secundario-vo, $lightness: 50%)
+      color: textColor(color.adjust($color-secundario-vo, $lightness: 50%))
+      border: solid 4px $color-secundario-vo
+  &.color-terciario
+    background-color: $color-terciario
+    *
+      color: textColor($color-terciario)
+    &--borde
+      background-color: color.adjust($color-terciario, $lightness: 50%)
+      color: textColor(color.adjust($color-terciario, $lightness: 50%))
+      border: solid 4px $color-terciario
+  &.color-terciario-vc
+    background-color: $color-terciario-vc
+    *
+      color: textColor($color-terciario-vc)
+    &--borde
+      background-color: color.adjust($color-terciario-vc, $lightness: 50%)
+      color: textColor(color.adjust($color-terciario-vc, $lightness: 50%))
+      border: solid 4px $color-terciario-vc
   &.color-acento-contenido
     background-color: $color-acento-contenido
     *
@@ -80,6 +235,14 @@
       background-color: color.adjust($color-acento-contenido, $lightness: 50%)
       color: textColor(color.adjust($color-acento-contenido, $lightness: 50%))
       border: solid 4px $color-acento-contenido
+  &.color-acento-contenido-vc
+    background-color: $color-acento-contenido-vc
+    *
+      color: textColor($color-acento-contenido-vc)
+    &--borde
+      background-color: color.adjust($color-acento-contenido-vc, $lightness: 50%)
+      color: textColor(color.adjust($color-acento-contenido-vc, $lightness: 50%))
+      border: solid 4px $color-acento-contenido-vc
   &.color-acento-botones
     background-color: $color-acento-botones
     *
@@ -88,6 +251,44 @@
       background-color: color.adjust($color-acento-botones, $lightness: 50%)
       color: textColor(color.adjust($color-acento-botones, $lightness: 50%))
       border: solid 4px $color-acento-botones
+  &.color-acento-botones-vc
+    background-color: $color-acento-botones-vc
+    *
+      color: textColor($color-acento-botones-vc)
+    &--borde
+      background-color: color.adjust($color-acento-botones-vc, $lightness: 50%)
+      color: textColor(color.adjust($color-acento-botones-vc, $lightness: 50%))
+      border: solid 4px $color-acento-botones-vc
+  &.color-adicional-1
+    background-color: $color-adicional-1
+    *
+      color: textColor($color-adicional-1)
+    &--borde
+      background-color: color.adjust($color-adicional-1, $lightness: 50%)
+      color: textColor(color.adjust($color-adicional-1, $lightness: 50%))
+      border: solid 4px $color-adicional-1
+  &.color-adicional-2
+    background-color: $color-adicional-2
+    *
+      color: textColor($color-adicional-2)
+    &--borde
+      background-color: color.adjust($color-adicional-2, $lightness: 50%)
+      color: textColor(color.adjust($color-adicional-2, $lightness: 50%))
+      border: solid 4px $color-adicional-2
+  &.color-adicional-3
+    background: linear-gradient(90deg, $color-secundario-vc 0%, $color-adicional-3 100%)
+    *
+      color: textColor($color-adicional-3)
+    &--borde
+      background-color: color.adjust($color-adicional-3, $lightness: 50%)
+      color: textColor(color.adjust($color-adicional-3, $lightness: 50%))
+      border: solid 4px $color-adicional-3
+  &.color-adicional-4
+    background-color: $color-adicional-4
+    &--borde
+      background-color: color.adjust($color-adicional-4, $lightness: 50%)
+      color: textColor(color.adjust($color-adicional-4, $lightness: 50%))
+      border: solid 4px $color-adicional-4
 
 // TARJETAS CON AVATAR
 .tarjeta-avatar
@@ -130,12 +331,12 @@
   margin-left: 30px
   &__numero
     border-radius: 60px
-    width: 60px
-    height: 60px
+    width: 85px
+    height: 85px
     display: inline-block
     position: absolute  
     left: 0
-    top: 25px
+    top: 20px
     transform: translateX(-50%)
     div
       position: absolute
@@ -151,8 +352,8 @@
         color: textColor($color-primario)
   &.color-secundario
     border-color: $color-secundario
+    background-color: $color-secundario-vc
     .tarjeta-numerada__numero
-      background-color: $color-secundario
       div
         color: textColor($color-secundario)
   &.color-acento-contenido
@@ -190,8 +391,8 @@
       transform: rotateY(180deg)
 
   &__img, &__contenido
-    -webkit-backface-visibility: hidden
-    backface-visibility: hidden
+    -webkit-backface-5isibility: hidden
+    backface-5isibility: hidden
   &__img
     position: absolute
     inset: 0
@@ -226,7 +427,6 @@
       background-color: $color-acento-botones
       color: textColor($color-acento-botones)
 
-
 .tarjeta-slide
   height: 100%
   position: relative
@@ -238,7 +438,6 @@
     background-position: center
     transform: translate(0,0)
     transition: transform 0.3s ease-in-out
-  
 
   &.arriba
     &:hover
