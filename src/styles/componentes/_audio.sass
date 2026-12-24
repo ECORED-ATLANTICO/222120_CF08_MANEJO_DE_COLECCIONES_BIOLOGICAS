@@ -27,19 +27,37 @@
     .spinner-border
       border-color: $color-primario
   &.color-secundario
+    background-color: $white !important
+    border-color: $color-primario !important
+    color: $color-sistema-texto !important
     .audio__btn
-      background-color: $color-secundario
+      margin-bottom: 3rem !important
+      background-color: $color-acento-botones
+      color: $color-sistema-texto !important
       &:hover
-        background-color: color.adjust($color-secundario, $lightness: -10%)
+        background-color: $color-acento-botones
+        color: $color-sistema-texto !important
     .spinner-border
       border-color: $color-secundario
+    .tarjeta-audio__texto
+      color: $color-sistema-texto !important
+      margin-bottom: 2rem !important
   &.color-acento-contenido
+    background-color: $white !important
+    border-color: $color-primario !important
+    color: $color-sistema-texto !important
     .audio__btn
-      background-color: $color-acento-contenido
+      margin-bottom: 3rem !important
+      background-color: $color-acento-botones
+      color: $color-sistema-texto !important
       &:hover
-        background-color: color.adjust($color-acento-contenido, $lightness: -10%)
+        background-color: $color-acento-botones
+        color: $color-sistema-texto !important
     .spinner-border
-      border-color: $color-acento-contenido
+      border-color: $color-secundario
+    .tarjeta-audio__texto
+      color: $color-sistema-texto !important
+      margin-bottom: 2rem !important
   &.color-acento-botones
     .audio__btn
       background-color: $color-acento-botones

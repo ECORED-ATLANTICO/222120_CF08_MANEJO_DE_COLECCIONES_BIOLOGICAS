@@ -29,7 +29,7 @@
 
   &--fondo-img-01
     color: $color-sistema-texto !important
-    background-image: url(../assets/curso/tema1/img_27.png) !important
+    background-image: url(../assets/curso/tema1/img_23.png) !important
     border-radius: 20px
     position: relative
     display: flex
@@ -41,7 +41,7 @@
     *
       color: textColor($color-sistema-h)
     @media screen and (max-width: 1024px)
-      background-image: url(../assets/curso/tema2/img_6.png) !important
+      background-image: url(../assets/curso/tema1/img_24.png) !important
 
     &.color-primario
       &:active, &:focus, &:hover
@@ -203,6 +203,14 @@
       background-color: $color-secundario-vc
       color: textColor(color.adjust($color-secundario-vc, $lightness: 50%))
       border: solid 4px $color-secundario-vc
+  &.color-secundario-v
+    background-color: $color-secundario-v
+    *
+      color: textColor($color-secundario-v)
+    &--borde
+      background-color: $color-secundario-v
+      color: textColor(color.adjust($color-secundario-v, $lightness: 50%))
+      border: solid 4px $color-secundario-v
   &.color-secundario-vo
     background-color: $color-secundario-vo
     *
