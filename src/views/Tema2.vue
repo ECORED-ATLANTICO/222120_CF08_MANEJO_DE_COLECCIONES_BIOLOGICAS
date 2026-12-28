@@ -113,7 +113,6 @@
           .tarjeta.color-secundario-vc.py-4.px-5.px-md-4.rounded-0(titulo="Divulgar")
             .row.justify-content-center.align-items-center.mb-0
               .col-12.col-lg-9.order-1.order-lg-2.mb-5.mb-lg-0
-                h4.mb-4 Divulgar
                 p.mb-0 Organice y presente la información de manera clara, confiable y accesible para facilitar su consulta por diferentes públicos. Defina el propósito de la divulgación, la pregunta que se busca responder, las evidencias que respaldan el contenido y los medios adecuados para compartirlo.
               .col-4.col-lg-3.mb-4.mb-lg-0.order-1.order-lg-2.mb-5.mb-lg-0
                 figure
@@ -121,7 +120,6 @@
           .tarjeta.color-secundario-vc.py-4.px-5.px-md-4.rounded-0(titulo="Mediar")
             .row.justify-content-center.align-items-center.mb-0
               .col-12.col-lg-9.order-1.order-lg-2.mb-5.mb-lg-0
-                h4.mb-4 Mediar
                 p.mb-0 Diseñe experiencias de interacción que permitan al público observar, explorar, formular preguntas y relacionar los contenidos con sus conocimientos y experiencias. Promueva el diálogo, la participación y el intercambio de ideas, reservando espacios para escuchar y resolver inquietudes.
               .col-4.col-lg-3.mb-4.mb-lg-0.order-1.order-lg-2.mb-5.mb-lg-0
                 figure
@@ -129,7 +127,6 @@
           .tarjeta.color-secundario-vc.py-4.px-5.px-md-4.rounded-0(titulo="Comunicar en digital")
             .row.justify-content-center.align-items-center.mb-0
               .col-12.col-lg-9.order-1.order-lg-2.mb-5.mb-lg-0
-                h4.mb-4 Comunicar en digital
                 p.mb-0 Adapte los contenidos a plataformas y medios digitales, garantizando una navegación sencilla, información actualizada y recursos de fácil consulta. Verifique su funcionamiento y accesibilidad, y disponga de alternativas de acceso para quienes tengan dificultades de conectividad o disponibilidad tecnológica.
               .col-4.col-lg-3.mb-4.mb-lg-0.order-1.order-lg-2.mb-5.mb-lg-0
                 figure
@@ -137,7 +134,6 @@
           .tarjeta.color-secundario-vc.py-4.px-5.px-md-4.rounded-0(titulo="Interpretar patrimonio")
             .row.justify-content-center.align-items-center.mb-0
               .col-12.col-lg-9.order-1.order-lg-2.mb-5.mb-lg-0
-                h4.mb-4 Interpretar patrimonio
                 p.mb-0 Explique el significado y valor del patrimonio mediante contenidos y experiencias que permitan relacionarlo con la historia, la cultura y el contexto de los públicos. Promueva la reflexión y el reconocimiento de su importancia, respetando siempre su procedencia, autenticidad y condiciones de conservación.
               .col-4.col-lg-3.mb-4.mb-lg-0.order-1.order-lg-2.mb-5.mb-lg-0
                 figure
@@ -575,10 +571,10 @@
         .tarjeta.tarjeta--fondo-img-01.py-3.px-5.mb-0(data-aos="zoom-in-right")
           .row.justify-content-start.align-items-center.mb-0
             .col-12.col-xl-8.mt-5.mb-1.pe-0.pe-xl-5.me-0.me-xl-2
-              p.mb-4 Consulte el pódcast #[strong «Una respuesta que cambia la siguiente visita»]. Reconozca cómo las respuestas del público permiten identificar aprendizajes y dificultades para orientar la mejora de las experiencias educativas. Al finalizar, proponga un ajuste para una actividad de su colección e indique cómo comprobaría su utilidad.
+              p.mb-4 Consulte el pódcast #[strong Una respuesta que cambia la siguiente visita:] cómo evaluar una actividad educativa en la colección biológica. Reconozca cómo las respuestas del público permiten identificar aprendizajes y dificultades para orientar la mejora de las experiencias educativas. Al finalizar, proponga un ajuste para una actividad de su colección e indique cómo comprobaría su utilidad.
               TarjetaAudio.color-acento-contenido.p-3.mb-0(
-                texto="<span style='font-style: normal !important;'>Una respuesta que cambia la siguiente visita"
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                texto="<span style='font-style: normal !important;'>Una respuesta que cambia la siguiente visita: cómo evaluar una actividad educativa en la colección biológica"
+                :audio="require_src('@/assets/curso/podcast/222120_CF08_Podcast_02.mp3')"
                 tiempo
               )
 

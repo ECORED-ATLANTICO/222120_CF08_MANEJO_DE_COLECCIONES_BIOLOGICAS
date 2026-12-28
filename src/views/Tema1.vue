@@ -108,7 +108,6 @@
             .tarjeta.color-secundario-vc.py-4.px-5.px-md-4.rounded-0(titulo="Delimitar")
               .row.justify-content-center.align-items-center.mb-0
                 .col-12.col-lg-9.order-1.order-lg-2.mb-5.mb-lg-0
-                  h4.mb-4 Delimitar
                   p.mb-0 Identifique qué concepto, proceso o relación científica se desea explicar y cuál es su importancia para el público. Seleccione fuentes confiables y verificables que respalden la información, asegurando que los documentos y versiones utilizados estén autorizados y actualizados.
                 .col-4.col-lg-3.mb-4.mb-lg-0.order-1.order-lg-2.mb-5.mb-lg-0
                   figure
@@ -116,7 +115,6 @@
             .tarjeta.color-secundario-vc.py-4.px-5.px-md-4.rounded-0(titulo="Reorganizar")
               .row.justify-content-center.align-items-center.mb-0
                 .col-12.col-lg-9.order-1.order-lg-2.mb-5.mb-lg-0
-                  h4.mb-4 Reorganizar
                   p.mb-0 Adapte la información científica a una secuencia clara y comprensible, partiendo de la pregunta principal y desarrollando progresivamente los conceptos necesarios. Utilice ejemplos, comparaciones y recursos visuales que faciliten la interpretación, sin perder la precisión del contenido.
                 .col-4.col-lg-3.mb-4.mb-lg-0.order-1.order-lg-2.mb-5.mb-lg-0
                   figure
@@ -124,7 +122,6 @@
             .tarjeta.color-secundario-vc.py-4.px-5.px-md-4.rounded-0(titulo="Conservar el sentido")
               .row.justify-content-center.align-items-center.mb-0
                 .col-12.col-lg-9.order-1.order-lg-2.mb-5.mb-lg-0
-                  h4.mb-4 Conservar el sentido
                   p.mb-0 Mantenga la fidelidad de la información original, diferenciando claramente los datos, las interpretaciones y las conclusiones. Evite simplificaciones que puedan cambiar el significado científico e indique las limitaciones, incertidumbres o condiciones que puedan afectar la comprensión del mensaje.
                 .col-4.col-lg-3.mb-4.mb-lg-0.order-1.order-lg-2.mb-5.mb-lg-0
                   figure
@@ -132,7 +129,6 @@
             .tarjeta.color-secundario-vc.py-4.px-5.px-md-4.rounded-0(titulo="Probar y revisar")
               .row.justify-content-center.align-items-center.mb-0
                 .col-12.col-lg-9.order-1.order-lg-2.mb-5.mb-lg-0
-                  h4.mb-4 Probar y revisar
                   p.mb-0 Valide el material mediante una prueba con personas del público objetivo para identificar dificultades de comprensión. Revise sus interpretaciones, recoja observaciones y ajuste los textos, ejemplos o recursos visuales cuando sea necesario, garantizando claridad y rigor científico.
                 .col-4.col-lg-3.mb-4.mb-lg-0.order-1.order-lg-2.mb-5.mb-lg-0
                   figure
@@ -389,10 +385,10 @@
         .tarjeta.tarjeta--fondo-img-01.py-3.px-5.mb-0(data-aos="zoom-in-right")
           .row.justify-content-start.align-items-center.mb-0
             .col-12.col-xl-8.mt-5.mb-4.pe-0.pe-xl-5.me-0.me-xl-2
-              p.mb-4 Consulte el pódcast #[strong «Antes de abrir la puerta»]. Descubra cómo la verificación de recursos y la preparación de alternativas permiten mantener el objetivo educativo ante situaciones imprevistas. Al finalizar, identifique una alternativa que podría incorporar a la planeación de su próxima actividad.
+              p.mb-4 Consulte el pódcast #[strong Antes de abrir la puerta: ] cómo planear una actividad educativa con la colección biológica. Descubra cómo la verificación de recursos y la preparación de alternativas permiten mantener el objetivo educativo ante situaciones imprevistas. Al finalizar, identifique una alternativa que podría incorporar a la planeación de su próxima actividad.
               TarjetaAudio.color-acento-contenido.p-3.mb-0(
-                texto="<span style='font-style: normal !important;'>Antes de abrir la puerta"
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                texto="<span style='font-style: normal !important;'>Antes de abrir la puerta: cómo planear una actividad educativa con la colección biológica"
+                :audio="require_src('@/assets/curso/podcast/222120_CF08_Podcast_01.mp3')"
                 tiempo
               )
 
@@ -415,19 +411,14 @@
       .col-12.col-lg-7.order-1.order-lg-2.mb-5.mb-lg-0
         TabsA.color-primario-vo.uno(data-aos="zoom-in-right")
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="1. Recibir")
-            h5.px-1.mb-4 Recibir
             p.px-1.mb-0 Dé la bienvenida a los participantes y genere un ambiente de confianza y disposición para el aprendizaje. Presente al equipo responsable, verifique las condiciones de acceso y explique el propósito de la actividad, su duración, metodología y normas de participación.
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="2. Activar")
-            h5.px-1.mb-4 Activar
             p.px-1.mb-0 Inicie con una pregunta orientadora, situación cotidiana o ejercicio breve que despierte el interés y permita identificar los conocimientos previos de los participantes. Promueva la expresión de diferentes opiniones y experiencias, sin convertir este momento en una evaluación.
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="3. Acompañar")
-            h5.px-1.mb-4 Acompañar
             p.px-1.mb-0 Oriente el desarrollo de la actividad mediante instrucciones claras y secuenciales. Facilite los materiales y recursos necesarios, resuelva inquietudes, observe las dificultades y brinde acompañamiento oportuno, respetando los diferentes ritmos y necesidades de aprendizaje.
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="4. Contrastar")
-            h5.px-1.mb-4 Contrastar
             p.px-1.mb-0 Promueva el análisis de las respuestas y experiencias, invitando a relacionarlas con los conceptos desarrollados y las evidencias disponibles. Ayude a diferenciar hechos, interpretaciones y dudas, favoreciendo la argumentación, la reflexión y la construcción colectiva del conocimiento.
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="5. Cerrar")
-            h5.px-1.mb-4 Cerrar
             p.px-1.mb-0 Realice una síntesis de los principales aprendizajes y destaque los aspectos más relevantes de la actividad. Recoja las opiniones y observaciones de los participantes, identifique inquietudes pendientes y establezca compromisos o acciones para fortalecer y dar continuidad al proceso formativo.
       .col-8.col-lg-5.order-1.order-lg-2.mb-5.mb-lg-0(data-aos="fade-up")
         figure

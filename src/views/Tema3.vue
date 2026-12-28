@@ -123,19 +123,14 @@
       .col-12.col-lg-7.order-1.order-lg-2.mb-5.mb-lg-0
         TabsA.color-primario-vo.uno(data-aos="zoom-in-right")
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="1. Describir")
-            h5.px-1.mb-4 Describir
             p.px-1.mb-0 Defina claramente la actividad que se pretende realizar, el lugar, el público participante y los materiales necesarios. Especifique el tipo de uso previsto, diferenciando entre consulta de imágenes, manipulación, recolección o traslado de elementos, para identificar las condiciones y restricciones correspondientes.
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="2. Consultar")
-            h5.px-1.mb-4 Consultar
             p.px-1.mb-0 Identifique los procedimientos institucionales y las disposiciones aplicables antes de realizar la actividad. Consulte al responsable de la colección o de los recursos y, cuando sea necesario, a las autoridades competentes para conocer los permisos y condiciones requeridas.
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="3. Comprobar")
-            h5.px-1.mb-4 Comprobar
             p.px-1.mb-0 Verifique que se cumplan los requisitos establecidos y que cada autorización cuente con su respectivo soporte, como permisos, certificaciones, licencias, préstamos o acuerdos. Identifique los documentos pendientes y las condiciones que deben resolverse antes de continuar.
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="4. Resolver")
-            h5.px-1.mb-4 Resolver
             p.px-1.mb-0 Obtenga la aprobación del responsable antes de utilizar los materiales o desarrollar la actividad. Si existen restricciones o no se cumplen las condiciones requeridas, ajuste el procedimiento o implemente una alternativa previamente autorizada.
           .tarjeta.color-primario-v.px-4.py-5.py-lg-0.h-100.d-flex.flex-column.justify-content-center(titulo="5. Documentar")
-            h5.px-1.mb-4 Documentar
             p.px-1.mb-0 Conserve los permisos, registros y versiones de los recursos utilizados, incluyendo las constancias de entrega y devolución cuando corresponda. Registre cualquier modificación, novedad o incidente para facilitar el seguimiento, la trazabilidad y la evaluación de la actividad.
       .col-8.col-lg-5.order-1.order-lg-2.mb-5.mb-lg-0(data-aos="fade-up")
         figure

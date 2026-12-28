@@ -171,7 +171,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/dist.pdf',
+        download: 'downloads/222120_CF08_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
@@ -279,37 +279,36 @@ export default {
   referencias: [
     {
       referencia:
-        'Chapman, A. D. (2020). <em>Current best practices for generalizing sensitive species occurrence data</em>. GBIF Secretariat. Recuperado de:',
+        'Chapman, A. D. (2020). <em>Current best practices for generalizing sensitive species occurrence data</em>. GBIF Secretariat.',
       link: 'https://doi.org/10.15468/doc-5jp4-5g10',
     },
     {
       referencia:
-        'Congreso de la República de Colombia (2012, 5 de julio). Ley 1549 de 2012. Por medio de la cual se fortalece la institucionalización de la política nacional de educación ambiental y su incorporación efectiva en el desarrollo territorial. Recuperado de:',
+        'Congreso de la República de Colombia (2012, 5 de julio). Ley 1549 de 2012. Por medio de la cual se fortalece la institucionalización de la política nacional de educación ambiental y su incorporación efectiva en el desarrollo territorial.',
       link: 'https://www.minambiente.gov.co/wp-content/uploads/2021/10/Ley_1549_de_2012.pdf',
     },
     {
       referencia:
-        'Naciones Unidas (1992). Convenio sobre la Diversidad Biológica. Artículo 13. Educación y conciencia pública. Recuperado de:',
+        'Naciones Unidas (1992). Convenio sobre la Diversidad Biológica. Artículo 13. Educación y conciencia pública.',
       link: 'https://www.cbd.int/convention/articles?a=cbd-13&lg=0',
     },
     {
       referencia:
-        'National Academies of Sciences, Engineering, and Medicine (2017). <em>Communicating science effectively: A research agenda</em>. The National Academies Press. Recuperado de:',
+        'National Academies of Sciences, Engineering, and Medicine (2017). <em>Communicating science effectively: A research agenda</em>. The National Academies Press.',
       link: 'https://doi.org/10.17226/23674',
     },
     {
       referencia:
-        'National Research Council (2009). <em>Learning science in informal environments: People, places, and pursuits</em>. The National Academies Press. Recuperado de:',
+        'National Research Council (2009). <em>Learning science in informal environments: People, places, and pursuits</em>. The National Academies Press.',
       link: 'https://doi.org/10.17226/12190',
     },
     {
       referencia:
-        'Presidencia de la República de Colombia (2015, 26 de mayo). Decreto 1076 de 2015. Decreto Único Reglamentario del Sector Ambiente y Desarrollo Sostenible. Recuperado de:',
+        'Presidencia de la República de Colombia (2015, 26 de mayo). Decreto 1076 de 2015. Decreto Único Reglamentario del Sector Ambiente y Desarrollo Sostenible.',
       link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=78153',
     },
     {
-      referencia:
-        'Secretaría CITES (s. f.). <em>The CITES registers</em>. Recuperado de:',
+      referencia: 'Secretaría CITES (s. f.). <em>The CITES registers</em>.',
       link: 'https://cites.org/eng/resources/registers.php',
     },
     {
@@ -318,13 +317,12 @@ export default {
       link: '',
     },
     {
-      referencia:
-        'UNESCO (2021). Recomendación sobre la Ciencia Abierta. Recuperado de:',
+      referencia: 'UNESCO (2021). Recomendación sobre la Ciencia Abierta.',
       link: 'https://www.unesco.org/en/legal-affairs/recommendation-open-science',
     },
     {
       referencia:
-        'World Wide Web Consortium (s. f.). <em>Planning audio and video media</em>. Web Accessibility Initiative. Recuperado de:',
+        'World Wide Web Consortium (s. f.). <em>Planning audio and video media</em>. Web Accessibility Initiative.',
       link: 'https://www.w3.org/WAI/media/av/planning/',
     },
   ],
